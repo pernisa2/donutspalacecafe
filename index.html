@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Donut's Palace Café</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- Fonte bonita para o site -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- CABEÇALHO -->
+  <header class="topo">
+    <div class="topo-conteudo">
+      <div class="logo-bloco">
+        <img src="logo oficial.png" alt="Logo Donut's Palace Café" class="logo-img">
+        <span class="logo-nome">Donut’s Palace Café</span>
+      </div>
+
+      <nav class="menu">
+        <!-- COLOCA SEU WHATSAPP REAL AQUI DEPOIS -->
+        <a href="https://w.app/tryj4g" target="_blank">Fale conosco</a>
+        <!-- COLOCA SEU @ DO INSTA AQUI -->
+        <a href="https://www.instagram.com/fabio.pernisa/" target="_blank">Nosso Instagram</a>
+        <!-- Vão ser páginas que criamos depois -->
+       <a href="os-mais-pedidos.html">Os Mais Pedidos</a>
+
+        <a href="javascript:void(0)" onclick="abrirBrindes()">Brindes Grátis</a>
+
+
+      </nav>
+    </div>
+  </header>
+
+  <!-- BLOCO PRINCIPAL COM O CARD -->
+  <main class="principal">
+    <section class="card-hero">
+      <div class="card-texto">
+        <h1>Donut’s Palace Café onde o sabor vira tradição.</h1>
+        <p>
+          O sabor real da realeza em cada mordida. Donuts fresquinhos, artesanais e macios como nuvem,
+          preparados todos os dias com ingredientes selecionados da melhor qualidade.
+        </p>
+        <p>
+          Recheios generosos e massas super macias que derretem na boca. Café fresco e feito na hora,
+          o par perfeito para seus donuts.
+        </p>
+        <p>
+          A experiência gourmet que Juiz de Fora merece.
+        </p>
+                <div class="mini-galeria">
+          <img src="donuts 2.jpg" alt="Donut especial 2">
+          <img src="donuts 3.jpg" alt="Donut especial 3">
+          <img src="donuts 4.png" alt="Donut especial 4">
+        </div>
+
+      </div>
+
+      <div class="card-imagem">
+        <img src="donuts.jpg" alt="Donut gourmet" class="card-img">
+      </div>
+    </section>
+  </main>
+  
+<section id="brindes" class="secao-brindes">
+    <div class="brindes-container">
+        <h2>A cada 100 reais consumidos um giro grátis</h2>
+
+        <p>A cada R$100 em consumação, você ganha um giro na nossa Roleta Premiada recheada de brindes exclusivos e prêmios inusitados!</p>
+
+        <p><strong>Apenas para consumos feitos no local.</strong></p>
+
+        <p>Fique de olho nas nossas promoções no Instagram, todo dia uma novidade nova!</p>
+    </div>
+</section>
+<script>
+  function abrirBrindes() {
+    const secao = document.getElementById("brindes");
+    if (!secao) return;
+
+    secao.style.display = "block"; // aparece
+    secao.scrollIntoView({ behavior: "smooth" }); // desce até ela suave
+  }
+
+  // SE a página for aberta já com #brindes na URL (ex: index.html#brindes),
+  // faz a mesma coisa que o botão faria.
+  window.addEventListener("DOMContentLoaded", function () {
+    if (window.location.hash === "#brindes") {
+      abrirBrindes();
+    }
+  });
+</script>
+
+</body>
+</html>
+

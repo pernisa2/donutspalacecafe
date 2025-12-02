@@ -1,0 +1,467 @@
+/* RESET BÁSICO */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  color: #3f2a22;
+  background-image: url("site fundo oficial.jpg");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+}
+
+/* LIMITE CENTRAL */
+.wrapper {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* CABEÇALHO FIXO */
+.topo {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: rgba(255, 240, 221, 0.94);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(0,0,0,0.06);
+}
+
+.topo-conteudo {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 10px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+/* LOGO + NOME */
+.logo-bloco {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo-img {
+  width: 60px;
+  height: 30px;
+  object-fit: contain;
+}
+
+.logo-nome {
+  font-weight: 1000;
+  font-size: 1.3rem;
+  color: #4a2d23;
+}
+
+/* MENU DO TOPO */
+.menu {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  flex-wrap: wrap;
+}
+
+.menu a {
+  text-decoration: none;
+  font-size: 0.95rem;
+  color: #4a2d23;
+  font-weight: 500;
+  position: relative;
+}
+
+.menu a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  width: 0;
+  height: 2px;
+  background: #ff9bc7; /* rosa donuts */
+  transition: width 0.2s ease;
+}
+
+.menu a:hover::after {
+  width: 100%;
+}
+
+.principal {
+  padding: 20px 0 60px;  /* card sobe mais perto do topo */
+}
+
+.card-hero {
+  max-width: 1200px;
+  margin: 0 auto;
+  background: rgba(255, 240, 221, 0.94);
+  border-radius: 24px;
+  box-shadow: 0 18px 45px rgba(0, 0, 0, 0.12);
+  padding: 28px 30px;
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+  gap: 24px;
+  align-items: flex-start; /* sobe o conteúdo */
+}
+
+/* TEXTO DO CARD */
+.card-texto h1 {
+  font-size: 2.1rem;
+  margin-bottom: 16px;
+  color: #4a2d23;
+}
+
+.card-texto p {
+  font-size: 0.98rem;
+  line-height: 1.7;
+  margin-bottom: 10px;
+}
+
+/* IMAGEM DO CARD */
+.card-imagem {
+  display: flex;
+  justify-content: center;
+}
+
+.card-img {
+  width: 100%;
+  max-width: 360px;
+  border-radius: 22px;
+  object-fit: cover;
+  box-shadow: 0 16px 32px rgba(0,0,0,0.18);
+}
+.mini-galeria {
+  display: flex;
+  gap: 30px;
+  margin-top: 36px;
+}
+
+.mini-galeria img {
+  width: 200px;
+  height: 200px;
+  border-radius: 14px;
+  object-fit: cover;
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.15);
+}
+
+/* RESPONSIVO */
+@media (max-width: 900px) {
+  .topo-conteudo {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .menu {
+    gap: 12px;
+  }
+
+  .card-hero {
+    grid-template-columns: 1fr;
+  }
+
+  .card-imagem {
+    order: -1; /* foto vem primeiro no celular */
+  }
+
+  .card-texto h1 {
+    font-size: 1.7rem;
+  }
+}
+
+@media (max-width: 600px) {
+  .logo-img {
+    width: 48px;
+    height: 48px;
+  }
+
+  .logo-nome {
+    font-size: 1.1rem;
+  }
+
+  .card-hero {
+    padding: 22px 18px;
+  }
+}
+body {
+  font-family: "Poppins", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  color: #3f2a22;
+  background-image: url("site fundo oficial.png");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  font-size: 17px; /* deixa tudo levemente maior */
+}
+html, body {
+  height: 100%;
+  overflow-x: hidden;  /* só impede rolagem pro lado */
+}
+
+/* Garantir que o cabeçalho permite posicionamento absoluto */
+.topo {
+  position: relative;
+  overflow: visible;
+}
+/* Seção de Brindes */
+/* Seção de Brindes – alinhada com o card principal */
+.secao-brindes {
+  padding: 60px 0 80px;          /* menos espaço lateral */
+  margin-top: 40px;
+  background: rgba(255, 245, 235, 0.75);
+  border-top: 2px solid #d9b089;
+}
+
+/* Caixa dos brindes centralizada e com largura parecida ao card de cima */
+.brindes-container {
+  max-width: 1200px;             /* mesma ideia do card principal */
+  margin: 0 auto;                /* centraliza na página */
+  background: #fff7ef;
+  padding: 40px;
+  border-radius: 24px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.18);
+  text-align: center;
+  border: 1px solid #eac9a8;
+}
+
+
+.brindes-container h2 {
+  font-size: 2rem;
+  color: #8b4a2b;
+  margin-bottom: 20px;
+  font-weight: 700;
+}
+
+.brindes-container p {
+  font-size: 1.1rem;
+  color: #5b3c29;
+  margin-top: 10px;
+  line-height: 1.6;
+}
+html {
+  scroll-behavior: smooth;
+}
+/* Esconde a seção de brindes por padrão */
+#brindes {
+  display: none;
+}
+header img {
+    height: 90px !important;
+    width: auto !important;
+}
+
+/* ====== PÁGINA OS MAIS PEDIDOS ====== */
+
+.secao-produtos {
+    min-height: calc(100vh - 120px); /* ocupa quase a tela inteira */
+    padding: 60px 20px 80px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.produtos-wrapper {
+    max-width: 1100px;
+    width: 100%;
+    background: rgba(255, 247, 239, 0.96);
+    border-radius: 24px;
+    padding: 40px 50px;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.18);
+}
+
+.produtos-wrapper h2 {
+    font-size: 2.3rem;
+    color: #8b4a2b;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.produtos-subtitulo {
+    text-align: center;
+    color: #6a4a34;
+    margin-bottom: 30px;
+    font-size: 1.05rem;
+}
+
+.grid-produtos {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.card-produto {
+    background: #fffaf3;
+    border-radius: 20px;
+    padding: 18px;
+    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.12);
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+.card-produto img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+    border-radius: 16px;
+    margin-bottom: 12px;
+}
+
+.card-produto h3 {
+    font-size: 1.2rem;
+    color: #8b4a2b;
+    margin-bottom: 8px;
+}
+
+.card-produto p {
+    font-size: 0.98rem;
+    color: #5b3c29;
+    line-height: 1.5;
+}
+
+/* Responsivo: em telas menores, vira 1 por linha */
+@media (max-width: 900px) {
+    .grid-produtos {
+        grid-template-columns: 1fr;
+    }
+}
+
+/*====== CORRIGE CABEÇALHO NA NOVA PÁGINA ======*/
+
+.header {
+    width: 100%;
+    background: rgba(255, 240, 221, 0.94);
+    padding: 200px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+    box-shadow: 0px 2px 8px rgba(0,0,0,0.15);
+}
+
+.logo {
+    width: 70px;
+    height: auto;
+}
+
+.logo-container {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.site-title {
+    font-size: 22px;
+    color: #5a2d0c;
+    font-weight: 700;
+}
+
+.nav-links {
+    display: flex;
+    gap: 25px;
+    list-style: none;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #5a2d0c;
+    font-size: 17px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #a3561a;
+}
+
+/*====== CONFIGURA FUNDO PADRÃO DO SITE ======*/
+
+.background-overlay {
+    background-image: url("site fundo oficial.png");
+    background-size: cover;
+    background-position: center;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -2;
+    opacity: 0.9;
+}
+
+/*====== ESTILO DA PÁGINA OS MAIS PEDIDOS ======*/
+
+.mais-pedidos-section {
+    margin-top: 50px;
+    padding: 40px 0;
+    background: rgba(255, 240, 221, 0.94);
+    width: 80%;
+    margin-left: auto;
+    margin-right: auto;
+    border-radius: 20px;
+    backdrop-filter: blur(4px);
+}
+
+.mais-pedidos-title {
+    text-align: center;
+    font-size: 36px;
+    color: #5a2d0c;
+    margin-bottom: 40px;
+}
+
+.produtos-container {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.produto-card {
+    background: rgba(255, 255, 255, 0.75);   /* igual ao card principal */
+    width: 260px;
+    padding: 25px;
+    border-radius: 25px;                     /* mesmo formato arredondado */
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);  /* mesma sombra */
+    backdrop-filter: blur(3px);              /* dá o mesmo efeito de vidro */
+    transition: transform 0.2s ease;
+}
+
+.produto-card:hover {
+    transform: scale(1.03); /* opcional (fica bonito) */
+}
+
+
+.produto-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 14px;
+    margin-bottom: 12px;
+}
+
+.produto-card h3 {
+    margin-top: 15px;
+    font-size: 1.25rem;
+    font-weight: bold;
+    color: #3b281c;   /* mesma cor da identidade visual */
+}
+
+.produto-card p {
+    font-size: 0.95rem;
+    color: #5a4639;
+    margin-top: 10px;
+}
+.produto-card img {
+    width: 100%;
+    border-radius: 18px;
+}
+
+
+
+
+
