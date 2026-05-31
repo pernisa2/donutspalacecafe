@@ -46,3 +46,12 @@ Se preferir rodar os arquivos diretamente no seu computador:
 ## 🧑‍💻 Desenvolvedor
 
 *   **GitHub:** [@pernisa2](https://github.com/pernisa2)
+
+---
+
+
+### 📐 Demonstração Visual
+
+<p align="center">
+* <img width="1673" height="624" alt="Gemini_Generated_Image_y5pxbuy5pxbuy5px" src="https://github.com/user-attachments/assets/4320ed0b-4d3a-4033-ad5f-48f640748f03" />
+</p>
